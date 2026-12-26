@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-26T10:07:17 IST" name="Suite" finished-at="2026-12-26T10:07:29 IST" duration-ms="11853">
+    <groups>
+    </groups>
+    <test started-at="2026-12-26T10:07:17 IST" name="Test" finished-at="2026-12-26T10:07:29 IST" duration-ms="11853">
+      <class name="testpkg.Checkoutest">
+        <test-method is-config="true" signature="browsersetup()[pri:0, instance:testpkg.Checkoutest@217ed35e]" started-at="2026-12-26T10:07:17 IST" name="browsersetup" finished-at="2026-12-26T10:07:19 IST" duration-ms="1554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browsersetup -->
+        <test-method is-config="true" signature="objmethods()[pri:0, instance:testpkg.Checkoutest@217ed35e]" started-at="2026-12-26T10:07:19 IST" name="objmethods" finished-at="2026-12-26T10:07:19 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethods -->
+        <test-method signature="cartverfy()[pri:0, instance:testpkg.Checkoutest@217ed35e]" started-at="2026-12-26T10:07:19 IST" name="cartverfy" finished-at="2026-12-26T10:07:29 IST" duration-ms="10232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartverfy -->
+      </class> <!-- testpkg.Checkoutest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
